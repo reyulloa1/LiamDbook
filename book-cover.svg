@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 900" role="img" aria-label="Portada de Liam D">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d9ecff"/>
+      <stop offset="100%" stop-color="#fef6e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="700" height="900" fill="url(#bg)" rx="24"/>
+  <circle cx="350" cy="280" r="220" fill="#eef7ff"/>
+  <text x="350" y="130" text-anchor="middle" font-size="60" font-family="Georgia, serif" fill="#b9872a">Liam D,</text>
+  <text x="350" y="190" text-anchor="middle" font-size="44" font-family="Georgia, serif" fill="#384265">el niño más esperado</text>
+  <rect x="95" y="420" width="510" height="360" rx="26" fill="#fff7ef" stroke="#f2dbc7"/>
+  <text x="350" y="535" text-anchor="middle" font-size="34" font-family="Georgia, serif" fill="#9d6f6f">Portada referencial</text>
+  <text x="350" y="585" text-anchor="middle" font-size="25" font-family="Arial" fill="#6a5e59">Reemplaza este archivo por la imagen real</text>
+  <text x="350" y="845" text-anchor="middle" font-size="40" font-family="Georgia, serif" fill="#3f325f">Viulissa D.</text>
+</svg>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sobre el libro | Liam D Book</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="brand" href="index.html">Liam D Book</a>
+        <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+        <ul class="nav-links">
+          <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+          <li><a href="about.html" data-i18n="nav.about">Sobre el libro</a></li>
+          <li><a href="buy.html" class="btn btn-small" data-i18n="nav.buy">Comprar ahora</a></li>
+          <li>
+            <button class="lang-toggle" id="langToggle" data-language="es">🇪🇸 ES / 🇺🇸 EN</button>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container page-content">
+      <section class="card fade-up">
+        <h1 data-i18n="about.bookTitle">Sobre el libro</h1>
+        <p data-i18n="about.bookBody">
+          Liam D, el niño más esperado es una carta de amor a la espera, a la familia y al milagro de un nuevo comienzo. Cada página fue escrita para acompañar a madres, padres y seres queridos en ese viaje lleno de ilusión que transforma el corazón para siempre.
+        </p>
+        <p data-i18n="about.bookBody2">
+          Es un libro ideal para leer durante el embarazo, regalar en un baby shower o conservar como recuerdo familiar para las generaciones que vienen.
+        </p>
+      </section>
+
+      <section class="card fade-up">
+        <h2 data-i18n="about.authorTitle">Sobre la autora: Viulissa D.</h2>
+        <p data-i18n="about.authorBody">
+          Viulissa D. escribe desde la emoción de los pequeños momentos que marcan una vida: una patadita en el vientre, una canción antes de dormir y un abrazo que lo dice todo. Su misión es crear historias que acompañen a las familias en sus etapas más dulces.
+        </p>
+        <p data-i18n="about.authorBody2">
+          Con una voz cálida y cercana, Viulissa convierte recuerdos íntimos en cuentos que se atesoran por años.
+        </p>
+        <a class="btn" href="buy.html" data-i18n="about.cta">Quiero mi copia</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <p>© <span id="year"></span> Liam D Book</p>
+        <div class="socials" aria-label="Redes sociales">
+          <span>◉ Instagram</span>
+          <span>◉ Facebook</span>
+          <span>◉ TikTok</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
