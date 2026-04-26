@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Liam D Book | Liam D, el niño más esperado</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="brand" href="index.html">Liam D Book</a>
+        <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+        <ul class="nav-links">
+          <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+          <li><a href="about.html" data-i18n="nav.about">Sobre el libro</a></li>
+          <li><a href="buy.html" class="btn btn-small" data-i18n="nav.buy">Comprar ahora</a></li>
+          <li>
+            <button class="lang-toggle" id="langToggle" data-language="es">🇪🇸 ES / 🇺🇸 EN</button>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <div class="hero-copy fade-up">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Un cuento para abrazar el comienzo de una vida</p>
+          <h1 data-i18n="hero.title">Liam D, el niño más esperado</h1>
+          <p data-i18n="hero.description">
+            Una historia que captura la ternura de esperar, soñar y amar a un hijo incluso antes de conocer su voz.
+          </p>
+          <a class="btn" href="buy.html" data-i18n="hero.cta">Consigue tu copia hoy</a>
+        </div>
+        <div class="book-frame fade-up">
+          <img src="book-cover.svg" alt="Portada del libro Liam D, el niño más esperado" />
+        </div>
+      </section>
+
+      <section class="message container card fade-up">
+        <h2 data-i18n="message.title">Cada espera tiene su latido</h2>
+        <p data-i18n="message.body">
+          Este libro nace de ese amor silencioso que crece en cada ecografía, en cada conversación nocturna y en cada promesa que una familia le hace al bebé que está por llegar.
+        </p>
+      </section>
+
+      <section class="container excerpt fade-up">
+        <h2 data-i18n="excerpt.title">Un pequeño fragmento</h2>
+        <blockquote data-i18n="excerpt.body">
+          “Antes de verte, ya te soñábamos.<br />
+          Antes de abrazarte, ya te cuidábamos.<br />
+          Y en cada amanecer, tu nombre
+          era el regalo más bonito de nuestro corazón.”
+        </blockquote>
+      </section>
+
+      <section class="container summary fade-up">
+        <h2 data-i18n="summary.title">Sobre la historia</h2>
+        <p data-i18n="summary.body">
+          Liam D, el niño más esperado es un cuento emotivo sobre la ilusión de convertirse en padres. A través de escenas llenas de calidez, acompaña a una familia desde la dulce espera hasta el encuentro que cambia su mundo para siempre.
+        </p>
+        <a class="btn btn-secondary" href="buy.html" data-i18n="summary.cta">Regala este recuerdo</a>
+      </section>
+
+      <section class="container testimonials fade-up">
+        <h2 data-i18n="testimonials.title">Lo que dicen las familias</h2>
+        <div class="testimonial-grid">
+          <article class="card">
+            <p data-i18n="testimonials.one">“Lloré al terminarlo. Es el regalo perfecto para una mamá primeriza.”</p>
+            <span>— Daniela R.</span>
+          </article>
+          <article class="card">
+            <p data-i18n="testimonials.two">“La historia es tierna y auténtica. Ahora forma parte de nuestra rutina antes de dormir.”</p>
+            <span>— Carlos y Ana</span>
+          </article>
+          <article class="card">
+            <p data-i18n="testimonials.three">“Lo compré para mi hermana embarazada y fue el regalo más especial del baby shower.”</p>
+            <span>— Melissa T.</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="cta-band fade-up">
+        <div class="container cta-content">
+          <h2 data-i18n="ctaBand.title">Haz de esta historia un recuerdo para siempre</h2>
+          <a class="btn" href="buy.html" data-i18n="ctaBand.cta">Comprar por $19.99</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <p>© <span id="year"></span> Liam D Book</p>
+        <div class="socials" aria-label="Redes sociales">
+          <span>◉ Instagram</span>
+          <span>◉ Facebook</span>
+          <span>◉ TikTok</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
